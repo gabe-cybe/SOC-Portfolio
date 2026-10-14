@@ -60,6 +60,14 @@ Monté avec un objectif de sobriété : une seule machine virtuelle, l'hôte Win
 
 **État à la fin de la séance :** réseau isolé fonctionnel, VM accessible en SSH depuis l'hôte, adresse IP persistante.
 
+### Séance du 2026-10-13 — Wazuh opérationnel
+
+8. **Installation de Wazuh** (manager + indexeur + tableau de bord) via le script all-in-one (`wazuh-install.sh -a -o`).
+9. **Surveillance de `/var/log/auth.log`** ajoutée au manager pour capter les événements SSH.
+10. **Validation** par un premier exercice de bout en bout (brute force SSH → détection → triage).
+
+![Tableau de bord Wazuh](captures/wazuh-dashboard.png)
+
 ## Configuration (à compléter au fil des séances)
 
 - Installation de Wazuh (manager + tableau de bord) : _à venir_
